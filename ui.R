@@ -80,6 +80,6 @@ shinyUI(
         'samhallsanalys@regiondalarna.se'
       )
     ),
-    julspecial(figur = 'gang_platta')
+    sasongspynt(app_namn = 'digidel')
   )
 )
